@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* 
+ * Alibaba Custom Tokens & Base Styles 
+ * Since this is Tailwind v4, we can define theme variables directly in CSS!
+ */
+
+@theme {
+  --color-brand: #ff6a00;
+  --color-brand-dark: #cc5500;
+  --color-brand-light: #ff8c40;
+  --color-secondary: #000000;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: #f5f5f5;
+    color: #333333;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
